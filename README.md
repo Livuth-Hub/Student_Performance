@@ -3,7 +3,7 @@
 
 ## Demo Link
 <!-- Link to live app, dashboard, notebook (Colab/Jupyter), or walkthrough video -->
-- Live Demo / Notebook: [Add URL]
+- Live Demo / Notebook: (https://github.com/Livuth-Hub/Student_Performance.git)
 
 ## Table of Contents (optional)
 - [Business Understanding](#business-understanding)
